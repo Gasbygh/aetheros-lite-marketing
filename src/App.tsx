@@ -971,6 +971,20 @@ function Footer() {
         <div className="mt-2 text-[13px] font-medium text-emerald-400">
           Created &amp; built by George Lamptey — Gasby
         </div>
+        <a
+          href="https://app.theraventech.com/status/5TTmAkYnW8e6_D05LZ1k"
+          target="_blank"
+          rel="noopener"
+          title="Protected by BlackRaven: see the live status"
+        >
+          <img
+            src="https://app.theraventech.com/badge/5TTmAkYnW8e6_D05LZ1k.svg?style=protected-dark-compact"
+            alt="Protected by BlackRaven"
+            width={207}
+            height={28}
+            loading="lazy"
+          />
+        </a>
         <div className="text-[11.5px] text-zinc-600">DigOS Lite 1.5 “Pretty UI” · {new Date().getFullYear()}</div>
       </div>
     </footer>
