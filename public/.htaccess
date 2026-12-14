@@ -1,0 +1,7 @@
+# Hostinger's build folder is never served.
+RewriteEngine On
+RewriteRule ^\.builds - [F,L]
+
+# Every visit to the page goes through index.php, where BlackRaven checks it first.
+DirectoryIndex index.php index.html
+RewriteRule ^index\.html$ index.php [L]
